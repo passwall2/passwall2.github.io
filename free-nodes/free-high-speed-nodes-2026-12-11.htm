@@ -309,36 +309,6 @@ sudo apt install google-proxy
     </div>
 <h4>FAQ</h4>
 <div class="panel panel-default">
-    <div class="panel-heading"><h5>Nekoray 的节点订阅更新是否可定时执行？</h5></div>
-    <div class="panel-body">
-        是的。Nekoray 可以设置订阅更新频率，如每天或每小时。程序会自动下载更新节点并替换旧节点，保证用户始终使用最新线路。<hr />    </div>
-</div>
-<div class="panel panel-default">
-    <div class="panel-heading"><h5>Clash 的节点健康检测如何工作？</h5></div>
-    <div class="panel-body">
-        Clash 会定期对每个节点进行延迟和丢包率测试，并根据结果标记节点健康状态。结合策略组，可以自动切换到最优节点，避免访问高延迟或失效节点，提高整体网络稳定性和效率。<hr />    </div>
-</div>
-<div class="panel panel-default">
-    <div class="panel-heading"><h5>Clash 运行在低配设备上卡顿，如何减轻资源占用？</h5></div>
-    <div class="panel-body">
-        减少 rule-provider 数量、关闭不必要的日志与统计、降低 DNS 轮询频率并禁用内置测速；若使用 TUN 模式，可改为代理模式减少内核负担。必要时升级到更高性能的设备或使用更轻量内核。<hr />    </div>
-</div>
-<div class="panel panel-default">
-    <div class="panel-heading"><h5>Nekoray 如何实现节点延迟自动切换？</h5></div>
-    <div class="panel-body">
-        Nekoray 支持配置策略组（Policy Group），用户可设置 URL 测试或周期检测机制，根据延迟自动选择最优节点。此功能能提升稳定性，尤其适合多线路机场订阅用户。<hr />    </div>
-</div>
-<div class="panel panel-default">
-    <div class="panel-heading"><h5>V2Ray 的 TCP + TLS 模式适合什么场景？</h5></div>
-    <div class="panel-body">
-        TCP + TLS 模式可模拟 HTTPS 流量，增强抗封锁能力。适合网络封锁严格的环境，通过策略组选择最佳节点，可保证访问速度和连接稳定性，尤其适用于网页浏览和视频播放。<hr />    </div>
-</div>
-<div class="panel panel-default">
-    <div class="panel-heading"><h5>Surfboard 在 iOS 上无法连接时如何调试？</h5></div>
-    <div class="panel-body">
-        检查 iOS 的 VPN 配置权限是否授予，确认订阅链接或手动配置填写无误；查看 Surfboard 的日志或诊断页面，查看是否为 DNS 问题、TLS 错误或节点超时，并尝试切换节点或重启应用。<hr />    </div>
-</div>
-<div class="panel panel-default">
     <div class="panel-heading"><h5>QuantumultX 支持按端口和协议分流吗？</h5></div>
     <div class="panel-body">
         支持。QuantumultX 可以按 TCP、UDP、端口和应用协议分流流量，结合策略组使用，确保游戏、视频和广告屏蔽走最优节点，提高访问速度和网络稳定性。<hr />    </div>
@@ -349,14 +319,44 @@ sudo apt install google-proxy
         Nekobox 更注重轻量化和本地化，界面简洁，支持多协议基础功能；而 Hiddify Next 则整合了订阅转换、测速、规则分流等高级功能，更适合技术用户使用。<hr />    </div>
 </div>
 <div class="panel panel-default">
+    <div class="panel-heading"><h5>Clash 的节点健康检测如何工作？</h5></div>
+    <div class="panel-body">
+        Clash 会定期对每个节点进行延迟和丢包率测试，并根据结果标记节点健康状态。结合策略组，可以自动切换到最优节点，避免访问高延迟或失效节点，提高整体网络稳定性和效率。<hr />    </div>
+</div>
+<div class="panel panel-default">
+    <div class="panel-heading"><h5>PassWall2 的“节点切换策略”如何配置？</h5></div>
+    <div class="panel-body">
+        在 PassWall2 中可设置多节点策略，如“按延迟排序”、“自动选择最快节点”等。程序会定期测速，根据实时数据自动切换线路，保证连接的稳定性和速度。<hr />    </div>
+</div>
+<div class="panel panel-default">
+    <div class="panel-heading"><h5>Nekoray 如何实现节点延迟自动切换？</h5></div>
+    <div class="panel-body">
+        Nekoray 支持配置策略组（Policy Group），用户可设置 URL 测试或周期检测机制，根据延迟自动选择最优节点。此功能能提升稳定性，尤其适合多线路机场订阅用户。<hr />    </div>
+</div>
+<div class="panel panel-default">
+    <div class="panel-heading"><h5>Nekoray 的节点订阅更新是否可定时执行？</h5></div>
+    <div class="panel-body">
+        是的。Nekoray 可以设置订阅更新频率，如每天或每小时。程序会自动下载更新节点并替换旧节点，保证用户始终使用最新线路。<hr />    </div>
+</div>
+<div class="panel panel-default">
+    <div class="panel-heading"><h5>Clash 运行在低配设备上卡顿，如何减轻资源占用？</h5></div>
+    <div class="panel-body">
+        减少 rule-provider 数量、关闭不必要的日志与统计、降低 DNS 轮询频率并禁用内置测速；若使用 TUN 模式，可改为代理模式减少内核负担。必要时升级到更高性能的设备或使用更轻量内核。<hr />    </div>
+</div>
+<div class="panel panel-default">
+    <div class="panel-heading"><h5>V2Ray 的 TCP + TLS 模式适合什么场景？</h5></div>
+    <div class="panel-body">
+        TCP + TLS 模式可模拟 HTTPS 流量，增强抗封锁能力。适合网络封锁严格的环境，通过策略组选择最佳节点，可保证访问速度和连接稳定性，尤其适用于网页浏览和视频播放。<hr />    </div>
+</div>
+<div class="panel panel-default">
     <div class="panel-heading"><h5>SSR 的端口转发功能如何开启？</h5></div>
     <div class="panel-body">
         在服务器端配置文件中启用 port_forwarding 参数并指定目标端口与地址。确保防火墙开放转发端口，客户端使用对应端口连接即可实现流量中继。此功能常用于内网穿透或端口复用。<hr />    </div>
 </div>
 <div class="panel panel-default">
-    <div class="panel-heading"><h5>PassWall2 的“节点切换策略”如何配置？</h5></div>
+    <div class="panel-heading"><h5>Surfboard 在 iOS 上无法连接时如何调试？</h5></div>
     <div class="panel-body">
-        在 PassWall2 中可设置多节点策略，如“按延迟排序”、“自动选择最快节点”等。程序会定期测速，根据实时数据自动切换线路，保证连接的稳定性和速度。    </div>
+        检查 iOS 的 VPN 配置权限是否授予，确认订阅链接或手动配置填写无误；查看 Surfboard 的日志或诊断页面，查看是否为 DNS 问题、TLS 错误或节点超时，并尝试切换节点或重启应用。    </div>
 </div>
 <div class="panel panel-default mt-5">
     <div class="panel-heading">
@@ -404,16 +404,16 @@ sudo apt install google-proxy
     </div>
     <div class="panel-body">
         <ul class="p-0 x-0" style="list-style: none;margin: 0;padding: 0;">
-                        <li class="py-2"><a href="/free-nodes/free-high-speed-nodes-2026-11-17.htm" title="「11月17日」最高速度19.8M/S，2026年Pass Wall2每天更新免费机场订阅节点链接">「11月17日」最高速度19.8M/S，2026年Pass Wall2每天更新免费机场订阅节点链接</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/free-node-subscribe-links-2026-11-19.htm" title="「11月19日」最高速度22.7M/S，2026年Pass Wall2每天更新免费机场订阅节点链接">「11月19日」最高速度22.7M/S，2026年Pass Wall2每天更新免费机场订阅节点链接</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-11-22-node-share.htm" title="「11月22日」最高速度19.9M/S，2026年Pass Wall2每天更新免费机场订阅节点链接">「11月22日」最高速度19.9M/S，2026年Pass Wall2每天更新免费机场订阅节点链接</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-12-12-node-share.htm" title="「12月12日」最高速度20.8M/S，2026年Pass Wall2每天更新免费机场订阅节点链接">「12月12日」最高速度20.8M/S，2026年Pass Wall2每天更新免费机场订阅节点链接</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-11-18-free-node-subscribe.htm" title="「11月18日」最高速度18.8M/S，2026年Pass Wall2每天更新免费机场订阅节点链接">「11月18日」最高速度18.8M/S，2026年Pass Wall2每天更新免费机场订阅节点链接</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-11-6-free-node-subscribe.htm" title="「11月6日」最高速度20.8M/S，2025年Pass Wall2每天更新免费机场订阅节点链接">「11月6日」最高速度20.8M/S，2025年Pass Wall2每天更新免费机场订阅节点链接</a><hr /></li>
                         <li class="py-2"><a href="/free-nodes/free-high-speed-nodes-2026-12-3.htm" title="「12月3日」最高速度21.2M/S，2026年Pass Wall2每天更新免费机场订阅节点链接">「12月3日」最高速度21.2M/S，2026年Pass Wall2每天更新免费机场订阅节点链接</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-12-4-node-share.htm" title="「12月4日」最高速度19.7M/S，2026年Pass Wall2每天更新免费机场订阅节点链接">「12月4日」最高速度19.7M/S，2026年Pass Wall2每天更新免费机场订阅节点链接</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-11-16-free-node-subscribe.htm" title="「11月16日」最高速度21.9M/S，2026年Pass Wall2每天更新免费机场订阅节点链接">「11月16日」最高速度21.9M/S，2026年Pass Wall2每天更新免费机场订阅节点链接</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/node-share-links-2026-11-27.htm" title="「11月27日」最高速度22.7M/S，2026年Pass Wall2每天更新免费机场订阅节点链接">「11月27日」最高速度22.7M/S，2026年Pass Wall2每天更新免费机场订阅节点链接</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/free-node-subscribe-links-2026-12-13.htm" title="「12月13日」最高速度19.3M/S，2026年Pass Wall2每天更新免费机场订阅节点链接">「12月13日」最高速度19.3M/S，2026年Pass Wall2每天更新免费机场订阅节点链接</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-12-10-free-subscribe-node.htm" title="「12月10日」最高速度21.6M/S，2026年Pass Wall2每天更新免费机场订阅节点链接">「12月10日」最高速度21.6M/S，2026年Pass Wall2每天更新免费机场订阅节点链接</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-12-16-node-share.htm" title="「12月16日」最高速度21.9M/S，2026年Pass Wall2每天更新免费机场订阅节点链接">「12月16日」最高速度21.9M/S，2026年Pass Wall2每天更新免费机场订阅节点链接</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/node-share-links-2026-11-21.htm" title="「11月21日」最高速度22.8M/S，2026年Pass Wall2每天更新免费机场订阅节点链接">「11月21日」最高速度22.8M/S，2026年Pass Wall2每天更新免费机场订阅节点链接</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-11-20-node-share.htm" title="「11月20日」最高速度19.4M/S，2026年Pass Wall2每天更新免费机场订阅节点链接">「11月20日」最高速度19.4M/S，2026年Pass Wall2每天更新免费机场订阅节点链接</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-12-6-free-node-subscribe.htm" title="「12月6日」最高速度19.1M/S，2026年Pass Wall2每天更新免费机场订阅节点链接">「12月6日」最高速度19.1M/S，2026年Pass Wall2每天更新免费机场订阅节点链接</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-11-22-node-share.htm" title="「11月22日」最高速度19.9M/S，2026年Pass Wall2每天更新免费机场订阅节点链接">「11月22日」最高速度19.9M/S，2026年Pass Wall2每天更新免费机场订阅节点链接</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-11-30-free-node-subscribe.htm" title="「11月30日」最高速度21.6M/S，2026年Pass Wall2每天更新免费机场订阅节点链接">「11月30日」最高速度21.6M/S，2026年Pass Wall2每天更新免费机场订阅节点链接</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/free-high-speed-nodes-2026-12-9.htm" title="「12月9日」最高速度22.6M/S，2026年Pass Wall2每天更新免费机场订阅节点链接">「12月9日」最高速度22.6M/S，2026年Pass Wall2每天更新免费机场订阅节点链接</a><hr /></li>
                     </ul>
     </div>
 </div>
@@ -425,7 +425,7 @@ sudo apt install google-proxy
     <div class="panel-body">
         <ul class="p-0 x-0" style="list-style: none;margin: 0;padding: 0;">
                         <li class="py-2">
-                <h4><span class="badge" style="float: right;">13</span> <a href="/date/2026-12/" title="2026-12 归档">2026-12</a></h4>
+                <h4><span class="badge" style="float: right;">20</span> <a href="/date/2026-12/" title="2026-12 归档">2026-12</a></h4>
             </li>
                         <li class="py-2">
                 <h4><span class="badge" style="float: right;">25</span> <a href="/date/2026-11/" title="2026-11 归档">2026-11</a></h4>
